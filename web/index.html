@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESP32 Polish Radio 📻</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📻 Polish Radio</h1>
+            <p class="subtitle">Polskie Stacje Radiowe</p>
+        </header>
+
+        <div class="player-section">
+            <div class="now-playing">
+                <div class="station-logo" id="stationLogo">🎙️</div>
+                <div class="station-info">
+                    <h2 id="stationName">Wybierz stację</h2>
+                    <p id="stationFreq">---</p>
+                </div>
+            </div>
+
+            <audio id="radioPlayer" controls>
+                Your browser does not support the audio element.
+            </audio>
+        </div>
+
+        <div class="stations-section">
+            <h3>Dostępne Stacje</h3>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="🔍 Szukaj stacji...">
+            </div>
+            <div class="stations-grid" id="stationsContainer">
+                <!-- Stacje będą załadowane tutaj przez JavaScript -->
+            </div>
+        </div>
+
+        <footer>
+            <p>ESP32 Polish Radio Server • Developed with ❤️</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
